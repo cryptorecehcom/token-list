@@ -1,0 +1,24 @@
+{
+  "name": "recehDEX",
+  "logoURI": "https://raw.githubusercontent.com/cryptorecehcom/images/631263f585e7e00bce94765754ec55398c43bae2/RecehChain-512.svg",
+  "keywords": [
+    "compound",
+    "defi"
+  ],
+  "timestamp": "2026-11-27T20:37:00.000+00:00",
+  "tokens": [
+    {
+      "chainId": 88808,
+      "address": "0xe29b9555b7d217ad4f9bd2b2704b2febcb87f66b",
+      "name": "USDR",
+      "symbol": "USDR",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/cryptorecehcom/token-logo/9e045dfe7c6dff6cc627035c2567cbf5b8fb2516/USDR.svg"
+    }
+  ],
+  "version": {
+    "major": 2,
+    "minor": 0,
+    "patch": 0
+  }
+}
