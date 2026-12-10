@@ -14,6 +14,14 @@
       "symbol": "USDR",
       "decimals": 6,
       "logoURI": "https://raw.githubusercontent.com/cryptorecehcom/token-logo/9e045dfe7c6dff6cc627035c2567cbf5b8fb2516/USDR.svg"
+    },
+    {
+      "chainId": 88808,
+      "address": "0xF5a7ddD66737C432E4Dff0e8260185a081Ad62c5",
+      "name": "Receh IDR",
+      "symbol": "IDRR",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/cryptorecehcom/token-logo/refs/heads/main/IDRR.webp"
     }
   ],
   "version": {
