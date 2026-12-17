@@ -22,6 +22,14 @@
       "symbol": "IDRR",
       "decimals": 6,
       "logoURI": "https://raw.githubusercontent.com/cryptorecehcom/token-logo/refs/heads/main/IDRR.webp"
+    },
+    {
+      "chainId": 88808,
+      "address": "0xdc0b36ae66bfe40115063845dff8e121eeea55fa",
+      "name": "RXPUL",
+      "symbol": "RX",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/cryptorecehcom/token-logo/refs/heads/main/RXPUL.webp"
     }
   ],
   "version": {
