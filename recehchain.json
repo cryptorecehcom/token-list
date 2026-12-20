@@ -30,6 +30,14 @@
       "symbol": "RX",
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/cryptorecehcom/token-logo/refs/heads/main/RXPUL.webp"
+    },
+    {
+      "chainId": 88808,
+      "address": "0x0164cea7fb5a336c975cede61d3e420da98d6dd0",
+      "name": "Hihu",
+      "symbol": "HIHU",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/cryptorecehcom/token-logo/refs/heads/main/HIHU.webp"
     }
   ],
   "version": {
