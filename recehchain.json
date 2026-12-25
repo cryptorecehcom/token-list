@@ -13,7 +13,7 @@
       "name": "Receh USD",
       "symbol": "USDR",
       "decimals": 6,
-      "logoURI": "https://raw.githubusercontent.com/cryptorecehcom/token-logo/9e045dfe7c6dff6cc627035c2567cbf5b8fb2516/USDR.svg"
+      "logoURI": "https://raw.githubusercontent.com/cryptorecehcom/token-logo/refs/heads/main/USDR.webp"
     },
     {
       "chainId": 88808,
